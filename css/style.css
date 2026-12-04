@@ -1,0 +1,294 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #183c2b;
+  background-color: #fbfaf6;
+  line-height: 1.5;
+}
+
+.pagina {
+  width: 92%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+a {
+  color: #184a36;
+}
+
+a:focus, summary:focus, button:focus, input:focus, select:focus {
+  outline: 3px solid #a34e20;
+}
+
+.sari {
+  position: absolute;
+  left: 10px;
+  top: -60px;
+  padding: 8px;
+  background-color: white;
+}
+
+.sari:focus {
+  top: 5px;
+}
+
+.anunt {
+  padding: 8px;
+  text-align: center;
+  color: white;
+  background-color: #184a36;
+}
+
+.antet, .subsol, .meniu, .categorii, .pret {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.antet, .subsol, .pret {
+  justify-content: space-between;
+}
+
+.antet, .subsol {
+  padding: 15px 0;
+}
+
+.sigla {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.meniu, .submeniu, .categorii {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.meniu a, .categorii a, .spre-formular {
+  display: block;
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+.meniu a:hover, .categorii a:hover, .spre-formular:hover {
+  background-color: #e0f1e7;
+  text-decoration: underline;
+}
+
+.meniu details {
+  position: relative;
+}
+
+summary, button {
+  cursor: pointer;
+}
+
+.submeniu {
+  position: absolute;
+  width: 150px;
+  background-color: white;
+  border: 1px solid #aabdb1;
+}
+
+.prezentare, .livrare, .campuri {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.prezentare {
+  align-items: center;
+  border-radius: 18px;
+  overflow: hidden;
+  background: linear-gradient(to right, #e3f3d8, #a8dec1);
+}
+
+.introducere {
+  padding: 35px;
+}
+
+.eticheta {
+  font-weight: bold;
+  color: #184a36;
+}
+
+h1, h2, h3, h4, p {
+  margin: 0 0 10px;
+}
+
+h1 {
+  font-size: 56px;
+  line-height: 1.1;
+}
+
+h2 {
+  font-size: 34px;
+}
+
+h3 {
+  font-size: 24px;
+}
+
+h4 {
+  font-size: 20px;
+}
+
+.descriere {
+  max-width: 360px;
+  color: #45594e;
+  margin-bottom: 20px;
+}
+
+.fotografie, .imagine-produs {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.buton {
+  display: inline-block;
+  background-color: #184a36;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  border: 0;
+  border-radius: 18px;
+  padding: 10px 18px;
+  transition: transform 0.2s;
+}
+
+.buton:hover {
+  background-color: #246044;
+  transform: translateY(-2px);
+}
+
+.sectiune {
+  margin: 45px 0;
+}
+
+.categorii, .pret {
+  flex-wrap: wrap;
+}
+
+.categorii a, .spre-formular {
+  border: 1px solid #aabdb1;
+  border-radius: 12px;
+  background-color: white;
+}
+
+.categorie {
+  margin-top: 25px;
+}
+
+.produse {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 15px;
+}
+
+.produs {
+  background-color: white;
+  border: 1px solid #d9e4db;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.imagine-produs {
+  transition: transform 0.2s;
+}
+
+.imagine-produs:hover {
+  transform: scale(1.02);
+}
+
+.date-produs, aside, .comanda {
+  padding: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+caption, th, td {
+  text-align: left;
+  padding: 8px;
+}
+
+th, td {
+  border: 1px solid #aabdb1;
+}
+
+thead, aside, .comanda {
+  background-color: #e0f1e7;
+}
+
+aside, .comanda {
+  border-radius: 16px;
+}
+
+aside details {
+  margin: 10px 0;
+}
+
+label {
+  font-weight: bold;
+}
+
+input, select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #aabdb1;
+  border-radius: 8px;
+  background-color: white;
+}
+
+form button {
+  margin-top: 15px;
+}
+
+footer {
+  border-top: 1px solid #aabdb1;
+}
+
+@media (max-width: 870px) {
+  .produse {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .introducere {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 590px) {
+  .prezentare, .produse, .livrare, .campuri {
+    grid-template-columns: 1fr;
+  }
+
+  .antet, .meniu, .subsol {
+    flex-wrap: wrap;
+  }
+
+  .antet nav {
+    width: 100%;
+    order: 2;
+  }
+
+  .sectiune {
+    margin: 30px 0;
+  }
+}
